@@ -1,0 +1,106 @@
+{
+  "employeeId": 1001,
+  "name": {
+    "firstName": "John",
+    "lastName": "Doe"
+  },
+  "designation": "Senior Data Engineer",
+  "bio": "John has over 8 years of experience in data engineering.\nHe specializes in Apache Spark, Kafka, and cloud data platforms.\nHe enjoys mentoring junior engineers.",
+  "contact": {
+    "email": "john.doe@example.com",
+    "phone": "+1-555-123-4567",
+    "address": {
+      "street": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10001"
+    }
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "Apache Spark",
+    "Scala",
+    "AWS"
+  ],
+  "projects": [
+    {
+      "projectId": "P101",
+      "projectName": "Customer Analytics",
+      "description": "Build a customer analytics platform.\nSupports real-time reporting.\nIntegrated with ML pipelines.",
+      "technologies": [
+        "Spark",
+        "Kafka",
+        "Delta Lake"
+      ]
+    },
+    {
+      "projectId": "P102",
+      "projectName": "Sales Dashboard",
+      "description": "Created ETL pipelines.\nAutomated daily reporting.",
+      "technologies": [
+        "Python",
+        "Airflow",
+        "Snowflake"
+      ]
+    }
+  ],
+  "education": {
+    "degree": "Master of Science",
+    "university": "State University",
+    "graduationYear": 2018,
+    "courses": [
+      "Distributed Systems",
+      "Big Data",
+      "Machine Learning"
+    ]
+  },
+  "certifications": [
+    {
+      "name": "AWS Certified Data Analytics",
+      "year": 2022
+    },
+    {
+      "name": "Databricks Data Engineer Professional",
+      "year": 2023
+    }
+  ],
+  "employmentHistory": [
+    {
+      "company": "ABC Corp",
+      "duration": {
+        "start": "2018-01-15",
+        "end": "2021-06-30"
+      },
+      "responsibilities": [
+        "Develop ETL pipelines",
+        "Optimize Spark jobs",
+        "Monitor production workflows"
+      ]
+    },
+    {
+      "company": "XYZ Technologies",
+      "duration": {
+        "start": "2021-07-01",
+        "end": "Present"
+      },
+      "responsibilities": [
+        "Lead data engineering team",
+        "Design data lake architecture",
+        "Implement CI/CD for data pipelines"
+      ]
+    }
+  ],
+  "preferences": {
+    "workMode": "Hybrid",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "notifications": {
+      "email": true,
+      "sms": false,
+      "push": true
+    }
+  }
+}

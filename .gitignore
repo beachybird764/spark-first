@@ -1,0 +1,16 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Spark
+spark-warehouse/
+
+# Hadoop temp files (optional)
+hadoop/logs/
+hadoop/bin/hadoop.dll
+hadoop/bin/winutils.exe
